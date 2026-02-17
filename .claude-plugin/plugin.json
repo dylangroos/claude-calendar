@@ -1,0 +1,10 @@
+{
+  "name": "claude-calendar",
+  "description": "Manage your Apple Calendar from Claude Code. Read events, create meetings, update schedules, and check availability — all from your terminal.",
+  "author": {
+    "name": "Dylan Groos",
+    "email": "dylangroos@gmail.com"
+  },
+  "version": "1.0.0",
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-calendar",
+  "description": "Let Claude Code manage your Apple Calendar. Read events, create meetings, update schedules, and check availability — all from your terminal.",
+  "owner": {
+    "name": "Dylan Groos",
+    "email": "dylangroos@gmail.com"
+  },
+  "metadata": {
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "calendar",
+      "description": "Full CRUD access to Apple Calendar via AppleScript. Read today's events, create meetings with alerts, update or reschedule appointments, delete events, list calendars, and check availability — all without leaving your terminal.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Dylan Groos",
+        "email": "dylangroos@gmail.com"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dylangroos/claude-calendar.git"
+      },
+      "category": "productivity",
+      "keywords": ["calendar", "events", "schedule", "meetings", "appointments", "macos", "apple-calendar"],
+      "license": "MIT",
+      "homepage": "https://github.com/dylangroos/claude-calendar",
+      "repository": "https://github.com/dylangroos/claude-calendar"
+    }
+  ]
+}
